@@ -2151,6 +2151,20 @@
       "summary": "河北大学与贵阳孔学堂文化传播中心签署合作协议，协同推进传统文化研究与传承创新",
       "timings": [],
       "first_seen": "2026-12-15T17:02:57+08:00"
+    },
+    "https://hbu.edu.cn/info/1095/22837.htm": {
+      "title": "关于举办Web of Science与学术型AI应用专题讲座的通知",
+      "source": "学校主页·通知公告",
+      "date": "2026-12-17",
+      "kind": "event",
+      "summary": "图书馆举办Web of Science与学术型AI专题讲座，欢迎师生届时到场参加",
+      "timings": [
+        {
+          "type": "event",
+          "time": "2026-12-24 14:30"
+        }
+      ],
+      "first_seen": "2026-12-17T17:00:28+08:00"
     }
   },
   "last_digest": "2026-12-17T14:01:15+08:00"
